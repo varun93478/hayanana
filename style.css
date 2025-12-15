@@ -1,0 +1,520 @@
+:root {
+    --primary-green: #06B88E;
+    --primary-pink: #F92675;
+    --primary-black: #000000;
+    --primary-white: #ffffff;
+}
+
+/* Colors */
+
+.primary-green {
+    color: var(--primary-green);
+}
+
+.primary-pink {
+    color: var(--primary-pink);
+}
+
+.primary-black {
+    color: var(--primary-black);
+}
+
+.primary-white {
+    color: var(--primary-white);
+}
+
+.cursor {
+    cursor: pointer;
+}
+
+/* Fonts */
+
+.font-pop-12-reg {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.font-pop-16-light {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.font-pop-16-reg {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.font-pop-16-semibold {
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+.font-pop-18-light {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+}
+
+.font-pop-18-reg {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.font-pop-18-semibold {
+    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+.font-pop-26-light {
+    font-family: "Poppins", sans-serif;
+    font-size: 26px;
+    font-weight: 300;
+}
+
+.font-pop-26-reg {
+    font-family: "Poppins", sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.font-pop-26-semibold {
+    font-size: 26px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+.font-pop-36-light {
+    font-family: "Poppins", sans-serif;
+    font-size: 36px;
+    font-weight: 300;
+}
+
+.font-pop-36-reg {
+    font-family: "Poppins", sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+}
+
+.font-pop-36-semibold {
+    font-size: 36px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+#left {
+    background-image: url('./img/hero-left-bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-size: 800px 850px;
+}
+
+#right {
+    background-image: url('./img/hero-right-bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-size: 900px 850px;
+    background-position-x: right;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+/* nav {
+    position: fixed !important;
+    width: 100%;
+    background: #04e5b02b;
+}
+
+.p-130 {
+    padding: 140px 100px;
+} */
+
+.p-200 {
+    padding-top: 200px;
+} 
+
+nav {
+    position: fixed !important;
+    width: 100%;
+    background: white;
+    /* background: #04e5b02b; */
+    z-index: 3;
+}
+
+section {
+    height: 100vh;
+}
+
+.nav-link {
+    padding: 8px 20px !important;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.nav-link:hover {
+    color: var(--primary-green);
+    /* font-weight: 600; */
+}
+
+.mt-48 {
+    margin-top: 48px;
+}
+
+/* .pt-48 {
+    padding-top: 48px;
+} */
+
+.logo {
+    width: 90px;
+}
+
+.god-image {
+    width: 270px;
+    margin-bottom: 24px;
+}
+
+.about-bdr {
+    border-bottom: 2px solid var(--primary-pink);
+}
+
+.right-align {
+    display: flex;
+    justify-content: center;
+    /* margin-right: 20px; */
+}
+
+.border-box {
+    border: 1px solid #04E5B0;
+    border-radius: 25px;
+    padding: 16px;
+    border-left: 25px solid #04E5B0;
+    background: var(--primary-white);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    min-height: 82px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    color: #263646;
+}
+
+.w-350 {
+    width: 380px;
+}
+
+.guru-img {
+    width: 270px;
+}
+
+.start-align {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+.img-end {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+
+#contact {
+    background: #04e5b02b;
+    padding: 100px;
+}
+
+.footer-logo {
+    padding-right: 30px;
+}
+
+input::placeholder,
+textarea,
+textarea::placeholder {
+    font: 14px;
+}
+
+.form-control:focus {
+    border-color: none;
+    outline: 0;
+    box-shadow: none;
+}
+
+.form-control {
+    border: 1px solid #04E5B0;
+}
+
+.btn-primary {
+    background: var(--primary-white);
+    padding: 10px 40px;
+    color: var(--primary-black);
+    border: 1px solid #04E5B0;
+    border-radius: 6px;
+}
+
+footer {
+    background: #06B88E 0% 0% no-repeat padding-box;
+    padding: 24px;
+    text-align: center;
+}
+
+.text-grey {
+    color: #707070;
+}
+
+.social-links img {
+    width: 40px;
+}
+
+.crecientech-logo {
+    width: 170px;
+    margin-right: 16px;
+    cursor: pointer;
+}
+
+.bg {
+    background: #04e5b02b;
+}
+
+.act {
+    color: var(--primary-pink);
+    font-weight: 500;
+}
+
+.act:hover {
+    color: var(--primary-pink) !important;
+}
+
+.accordion {
+    margin-right: 12px;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+#products .accordion-item {
+    margin-bottom: 16px;
+}
+
+.accordion-button {
+    padding: 1.5rem 1.25rem;
+}
+
+.accordion-button {
+    color: var(--secondary-gray);
+    background-color: white !important;
+    box-shadow: none !important;
+}
+
+.accordion-button:not(.collapsed) {
+    /* background: #04e5b02b !important; */
+    padding-bottom: 12px !important;
+}
+
+.custom {
+    color: var(--primary-pink) !important;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+
+.custom::after {
+    background-image: url(../img/plus1.svg) !important;
+}
+
+.custom:not(.collapsed)::after {
+    background-image: url(../img/minus1.svg) !important;
+}
+
+.events {
+    height: 250px;
+    width: 100%;
+    /* background: #04E5B0; */
+    border-radius: 25px;
+    border: 2px solid #04E5B0;
+}
+
+.poly {
+    clip-path: polygon(0 0, 65% 0, 90% 100%, 0% 100%);
+    height: 100%;
+    background: #04E5B0;
+    border-radius: 15px 0 0 15px;
+    padding: 16px;
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.w-260 {
+    width: 260px;
+}
+
+.homa {
+    width: 300px;
+}
+
+@media (min-width: 992px) {
+    .pt-48 {
+        margin-top: 48px;
+    }
+
+    .events-mob {
+        display: none;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .logo {
+        width: 100px;
+    }
+
+    section {
+        height: 100% !important;
+    }
+
+    .right-align {
+        justify-content: center !important;
+        margin-right: 0px !important;
+        margin-top: 25px;
+    }
+
+    .mt-48 {
+        margin-top: 24px !important;
+    }
+
+    .pt-48 {
+        padding-top: 24px;
+    }
+
+    .start-align {
+        justify-content: center;
+        margin: 20px 0;
+    }
+
+    #left,
+    #right {
+        background: #04e5b02b;
+    }
+
+    .reverse {
+        flex-direction: column-reverse;
+    }
+
+    .img-end {
+        justify-content: center;
+        padding: 20px 0;
+    }
+
+    .contact {
+        margin-top: 16px;
+    }
+
+    .events {
+        display: none;
+    }
+
+    .events-mob {
+        width: 100%;
+    /* background: #04E5B0; */
+    border-radius: 20px;
+    border: 2px solid #04E5B0;
+    padding: 16px;
+    text-align: center;
+    }
+
+    .homa {
+        margin-bottom: 24px;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 767px) {
+    .font-pop-36-semibold {
+        font-size: 30px !important;
+    }
+}
+
+@media (max-width: 767px) {
+   .acc {
+    flex-direction: column;
+   }
+
+   .accordion {
+    padding-bottom: 16px;
+   }
+
+   .center {
+    text-align: center;
+   }
+}
+
+@media (max-width: 576px) {
+    .font-pop-36-semibold {
+        font-size: 22px !important;
+    }
+
+    .font-16 {
+        font-size: 16px;
+    }
+
+    .font-14 {
+        font-size: 14px;
+    }
+
+    .font-20 {
+        font-size: 20px;
+    }
+
+    .god-image,
+    .guru-img,
+    .w-350 {
+        width: 200px;
+    }
+
+    #contact {
+        padding:  16px !important;
+    }
+
+    .border-box {
+        font-size: 12px !important;
+    }
+
+    .img-end {
+        padding-top: 30px;
+        padding-bottom: 0;
+    }
+
+    #contact {
+        padding-top: 40px !important;
+    }
+
+    .msg-res {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .w-50 {
+        width: 100% !important;
+    }
+
+    .homa {
+        width: 220px;
+    }
+}
+
+@media (max-width: 430px) {
+    .res {
+        flex-direction: column;
+    }
+}

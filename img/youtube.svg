@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="69" height="69" viewBox="0 0 69 69">
+  <defs>
+    <filter id="Ellipse_10" x="0" y="0" width="69" height="69" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feFlood flood-opacity="0.051"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_105522" data-name="Group 105522" transform="translate(-883.5 -861.5)">
+    <g id="Group_105521" data-name="Group 105521" transform="translate(100 1)">
+      <g id="Group_105518" data-name="Group 105518" transform="translate(15 12)">
+        <g id="Group_105516" data-name="Group 105516" transform="translate(113 -13)">
+          <g transform="matrix(1, 0, 0, 1, 655.5, 861.5)" filter="url(#Ellipse_10)">
+            <circle id="Ellipse_10-2" data-name="Ellipse 10" cx="27" cy="27" r="27" transform="translate(7.5 2.5)" fill="red"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <path id="Icon_ionic-logo-youtube" data-name="Icon ionic-logo-youtube" d="M35.761,10.462a5.466,5.466,0,0,0-5.2-5.709C26.663,4.57,22.69,4.5,18.633,4.5H17.367c-4.05,0-8.03.07-11.925.253a5.478,5.478,0,0,0-5.2,5.723C.07,12.98-.007,15.483,0,17.986S.07,22.992.239,25.5a5.484,5.484,0,0,0,5.2,5.73c4.092.19,8.29.274,12.558.267q6.412.021,12.558-.267a5.485,5.485,0,0,0,5.2-5.73c.169-2.51.246-5.013.239-7.523Q36.014,14.224,35.761,10.462ZM14.555,24.884V11.067l10.2,6.9Z" transform="translate(900.002 873)" fill="#fff"/>
+  </g>
+</svg>

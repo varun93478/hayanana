@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="69" height="69" viewBox="0 0 69 69">
+  <defs>
+    <filter id="Ellipse_10" x="0" y="0" width="69" height="69" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feFlood flood-opacity="0.051"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_105515" data-name="Group 105515" transform="translate(-655.5 -861.5)">
+    <g transform="matrix(1, 0, 0, 1, 655.5, 861.5)" filter="url(#Ellipse_10)">
+      <circle id="Ellipse_10-2" data-name="Ellipse 10" cx="27" cy="27" r="27" transform="translate(7.5 2.5)" fill="#fff"/>
+    </g>
+    <path id="Icon_awesome-facebook" data-name="Icon awesome-facebook" d="M52.787,26.97A26.257,26.257,0,0,0,26.675.563a26.433,26.433,0,0,0-4.08,52.5V34.6H15.961V26.97h6.633V21.152c0-6.618,3.9-10.273,9.863-10.273a39.751,39.751,0,0,1,5.846.515v6.5H35.01c-3.243,0-4.255,2.036-4.255,4.124V26.97H38L36.839,34.6H30.755V53.058A26.328,26.328,0,0,0,52.787,26.97Z" transform="translate(663.41 864.943)" fill="#3b5998"/>
+  </g>
+</svg>
